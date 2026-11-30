@@ -1,0 +1,52 @@
+.left-navigation {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin:12px 0 18px;
+}
+
+.left-navigation .btn {
+  display:block;
+  width:100%;
+  min-height:55px;
+  text-align:center;
+  font-size:19px;
+  font-weight:900;
+}
+
+#leftPrev {
+  background:#355474;
+}
+
+#leftNext {
+  background:#a97527;
+}
+
+#leftBoard {
+  background:#7050a2;
+}
+
+#leftFullscreen {
+  background:#137b72;
+}
+
+#leftPrev:disabled,
+#leftNext:disabled {
+  opacity:.4;
+  cursor:not-allowed;
+}
+
+.footer-nav #prev,
+.footer-nav #next,
+.footer-nav #openBoard,
+.footer-nav #fullscreenButton,
+.footer-nav #darkhanFullscreen {
+  display:none!important;
+}
+
+@media(max-width:900px) {
+  .left-navigation .btn {
+    font-size:15px;
+    min-height:43px;
+  }
+}
